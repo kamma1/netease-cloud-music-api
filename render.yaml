@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: kamma-netease-api
+    runtime: docker
+    plan: free
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: ENABLE_FLAC
+        value: "true"
+      - key: ENABLE_RANDOM_CN_IP
+        value: "true"
+      - key: ENABLE_GENERAL_UNBLOCK
+        value: "true"
